@@ -1,0 +1,27 @@
+{
+    "features_columns": [
+        "Product_Name",
+        "Product_Category",
+        "Shelf_Life_Days",
+        "Region",
+        "Store_Size",
+        "Cold_Storage_Capacity",
+        "Week_Number",
+        "Avg_Temperature",
+        "Rainfall",
+        "Holiday_Flag",
+        "Marketing_Spend",
+        "Discount_Percent",
+        "Wastage_Units",
+        "Price",
+        "Supplier_Name",
+        "Lead_Time_Days",
+        "Supply_Capacity"
+    ],
+    "metrics": {
+        "RMSE": 25.07650979894493,
+        "MAE": 7.843218482905984,
+        "MAPE (%)": 0.5578554624821425,
+        "R\u00b2": 0.9995448142032987
+    }
+}
